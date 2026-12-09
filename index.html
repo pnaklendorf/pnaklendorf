@@ -1,23 +1,18 @@
 <!DOCTYPE html>
-
 <html lang="en">
 
 <head>
 
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>PNAKLENDORF MYTHOS ☄️</title>
 
 <meta name="description" content="Pnaklendorf Mythos - The Cthulhu Mythos of Ricardo Meyer">
-
 <meta name="author" content="Ricardo Meyer Manríquez">
 
 <link rel="canonical" href="https://pnaklendorf.com/">
-
 <meta name="theme-color" content="#000000">
-
 <link rel="icon" type="image/png" href="https://pnaklendorf.com/eldersign.png?v=2">
 
 <!-- Open Graph -->
@@ -55,18 +50,12 @@ content="Pnaklendorf Mythos">
 <!-- JSON-LD -->
 
 <script type="application/ld+json">
-
 {
   "@context": "https://schema.org",
-
   "@type": "WebSite",
-
   "name": "Pnaklendorf Mythos",
-
   "url": "https://pnaklendorf.com/",
-
   "image": "https://pnaklendorf.com/Victory.jpg",
-
   "author": {
     "@type": "Person",
     "@id": "https://pnaklendorf.com/#ricardomeyer",
@@ -74,15 +63,10 @@ content="Pnaklendorf Mythos">
     "alternateName": "Ricardo Meyer Manríquez",
     "url": "https://pnaklendorf.com/"
   },
-
   "description": "The Cthulhu Mythos of Ricardo Meyer.",
-
   "inLanguage": "en",
-
   "genre": "Horror literature, Cthulhu Mythos and cosmic horror"
-
 }
-
 </script>
 
 <style>
@@ -98,22 +82,13 @@ body {
 }
 
 .page {
-    max-width: 700px;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
 header {
     padding: 0;
     text-align: center;
-}
-
-main,
-footer {
-    padding: 0;
-    text-align: left;
-}
-
-header {
     margin-bottom: 35px;
 }
 
@@ -214,6 +189,35 @@ hr {
     text-decoration: none;
 }
 
+/* MAIN: TWO COLUMNS */
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    padding: 0;
+    text-align: left;
+}
+
+.main-left {
+    min-width: 0;
+}
+
+.main-right {
+    min-width: 0;
+}
+
+/* DECORATIVE IMAGE */
+
+.decoration-image {
+    display: block;
+    width: 300px;
+    height: 300px;
+    max-width: 100%;
+    object-fit: cover;
+    border: 1px solid #222;
+}
+
 .social {
     margin: 0 0 25px;
     padding-left: 25px;
@@ -248,6 +252,8 @@ hr {
 
 footer {
     margin-top: 40px;
+    padding: 0;
+    text-align: left;
     color: #444;
     font-size: 12px;
 }
@@ -261,10 +267,17 @@ footer a {
     color: #666;
 }
 
+/* MOBILE */
+
 @media (max-width: 600px) {
 
     body {
         padding: 20px;
+    }
+
+    main {
+        grid-template-columns: 1fr;
+        gap: 30px;
     }
 
 }
@@ -280,8 +293,8 @@ footer a {
 <header>
 
 <img src="Pnaklendorf.png"
-  alt="Pnaklendorf"
-  width="220">
+     alt="Pnaklendorf"
+     width="220">
 
 <h1>PNAKLENDORF</h1>
 
@@ -324,55 +337,73 @@ footer a {
 
 <main>
 
-<a href="https://www.ligotti.net/index.php?members/r-von-pnaklendorf.5048/">
+    <!-- LEFT COLUMN: EXISTING CONTENT -->
 
-<img class="banner"
-     src="nightmare_banner.jpg"
-     width="300"
-     alt="Ricardo Meyer user profile on Thomas Ligotti Online">
+    <div class="main-left">
 
-</a>
+        <a href="https://www.ligotti.net/index.php?members/r-von-pnaklendorf.5048/">
 
-<a href="https://innerdemonsrecords.bandcamp.com/">
-    <img class="banner"
-         src="InnerDemonsRecords.jpg"
-         width="300"
-         alt="Inner Demons Records">
-</a>
+            <img class="banner"
+                 src="nightmare_banner.jpg"
+                 width="300"
+                 alt="Ricardo Meyer user profile on Thomas Ligotti Online">
 
-<h2 class="social-title">
-    Social
-</h2>
+        </a>
 
-<ul class="social">
+        <a href="https://innerdemonsrecords.bandcamp.com/">
 
-<li>
-    <a href="https://bandcamp.com/pnaklendorf">
+            <img class="banner"
+                 src="InnerDemonsRecords.jpg"
+                 width="300"
+                 alt="Inner Demons Records">
 
-        <img src="bandcamp.png"
-             alt="Bandcamp">
+        </a>
 
-        <span>
-            Bandcamp
-        </span>
+        <h2 class="social-title">
+            Social
+        </h2>
 
-    </a>
-</li>
+        <ul class="social">
 
-<li>
-    <a href="https://www.reddit.com/user/VonPnaklendorf/">
+            <li>
+                <a href="https://bandcamp.com/pnaklendorf">
 
-        <img src="Reddit.png"
-             alt="Reddit">
+                    <img src="bandcamp.png"
+                         alt="Bandcamp">
 
-        <span>
-            Reddit
-        </span>
+                    <span>
+                        Bandcamp
+                    </span>
 
-    </a>
-</li>
+                </a>
+            </li>
 
-</ul>
+            <li>
+                <a href="https://www.reddit.com/user/VonPnaklendorf/">
+
+                    <img src="Reddit.png"
+                         alt="Reddit">
+
+                    <span>
+                        Reddit
+                    </span>
+
+                </a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- RIGHT COLUMN: DECORATIVE IMAGE -->
+
+    <div class="main-right">
+
+        <img class="decoration-image"
+             src="ligottidagon.jpg"
+             alt="Ligotti Dagon">
+
+    </div>
 
 </main>
 
@@ -381,10 +412,8 @@ footer a {
 <hr>
 
 <p>
-    © All Rights Reserved. | Contact: 
+    © All Rights Reserved. | Contact:
     <a href="mailto:meyer@pnaklendorf.com">meyer@pnaklendorf.com</a>
-</p>
-    
 </p>
 
 </footer>
@@ -394,5 +423,3 @@ footer a {
 </body>
 
 </html>
-
-
