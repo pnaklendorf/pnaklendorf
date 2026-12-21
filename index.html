@@ -1,464 +1,292 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNAKLENDORF MYTHOS ☄️</title>
 
-<title>PNAKLENDORF MYTHOS ☄️</title>
+    <meta name="description" content="Pnaklendorf Mythos - The Cthulhu Mythos of Ricardo Meyer">
+    <meta name="author" content="Ricardo Meyer Manríquez">
+    <link rel="canonical" href="https://pnaklendorf.com/">
+    <meta name="theme-color" content="#000000">
 
-<meta name="description" content="Pnaklendorf Mythos - The Cthulhu Mythos of Ricardo Meyer">
-<meta name="author" content="Ricardo Meyer Manríquez">
+    <link rel="icon" href="https://pnaklendorf.com/eldersign.png?v=2">
 
-<link rel="canonical" href="https://pnaklendorf.com/">
-<meta name="theme-color" content="#000000">
-<link rel="icon" type="image/png" href="https://pnaklendorf.com/eldersign.png?v=2">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pnaklendorf Mythos">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Pnaklendorf Mythos ☄️">
+    <meta property="og:description" content="The Cthulhu Mythos of Ricardo Meyer.">
+    <meta property="og:url" content="https://pnaklendorf.com/">
+    <meta property="og:image" content="https://pnaklendorf.com/Victory.jpg?v=3">
+    <meta property="og:image:secure_url" content="https://pnaklendorf.com/Victory.jpg?v=3">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="2267">
+    <meta property="og:image:height" content="1600">
+    <meta property="og:image:alt" content="Pnaklendorf Mythos">
 
-<!-- Open Graph -->
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Pnaklendorf Mythos">
-<meta property="og:locale" content="en_US">
-
-<meta property="og:title" content="Pnaklendorf Mythos ☄️">
-
-<meta property="og:description"
-content="The Cthulhu Mythos of Ricardo Meyer.">
-
-<meta property="og:url"
-content="https://pnaklendorf.com/">
-
-<meta property="og:image"
-content="https://pnaklendorf.com/Victory.jpg?v=3">
-
-<meta property="og:image:secure_url"
-content="https://pnaklendorf.com/Victory.jpg?v=3">
-
-<meta property="og:image:type"
-content="image/jpeg">
-
-<meta property="og:image:width"
-content="2267">
-
-<meta property="og:image:height"
-content="1600">
-
-<meta property="og:image:alt"
-content="Pnaklendorf Mythos">
-
-<!-- JSON-LD -->
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Pnaklendorf Mythos",
-  "url": "https://pnaklendorf.com/",
-  "image": "https://pnaklendorf.com/Victory.jpg",
-  "author": {
-    "@type": "Person",
-    "@id": "https://pnaklendorf.com/#ricardomeyer",
-    "name": "Ricardo Meyer",
-    "alternateName": "Ricardo Meyer Manríquez",
-    "url": "https://pnaklendorf.com/"
-  },
-  "description": "The Cthulhu Mythos of Ricardo Meyer.",
-  "inLanguage": "en",
-  "genre": "Horror literature, Cthulhu Mythos and cosmic horror"
-}
-</script>
-
-<style>
-
-/* GENERAL */
-
-body {
-    margin: 0;
-    padding: 30px;
-    background: #000;
-    color: #ccc;
-    font-family: Tahoma, Verdana, Arial, sans-serif;
-    font-size: 13px;
-    line-height: 1.6;
-}
-
-.page {
-    max-width: 1100px;
-}
-
-/* HEADER */
-
-header {
-    padding: 0;
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-header > img {
-    display: block;
-    width: 220px;
-    max-width: 100%;
-    margin: 0 auto 25px;
-}
-
-h1 {
-    margin: 0 0 5px;
-    color: #fff;
-    font-family: Tahoma, Verdana, Arial, sans-serif;
-    font-size: 18px;
-    font-weight: normal;
-    letter-spacing: 0.08em;
-}
-
-h2 {
-    margin: 35px 0 5px;
-    color: #fff;
-    font-family: Tahoma, Verdana, Arial, sans-serif;
-    font-size: 16px;
-    font-weight: normal;
-    letter-spacing: 0.05em;
-}
-
-p {
-    margin: 0 0 25px;
-    color: #666;
-}
-
-header p {
-    margin-bottom: 15px;
-}
-
-header p:last-of-type {
-    margin-bottom: 25px;
-    color: #555;
-}
-
-/* LINKS */
-
-a {
-    color: #aaa;
-    text-decoration: none;
-    transition: color 0.2s ease;
-}
-
-a:visited {
-    color: #888;
-}
-
-a:hover {
-    color: #fff;
-    text-decoration: underline;
-}
-
-/* SEPARATORS */
-
-hr {
-    width: 100%;
-    margin: 25px 0;
-    border: 0;
-    border-top: 1px solid #222;
-}
-
-/* NAVIGATION */
-
-.navigation {
-    display: flex;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    background: #080808;
-    border: 1px solid #444;
-    border-top-color: #666;
-    border-left-color: #666;
-    text-align: left;
-}
-
-.navigation li {
-    margin: 0;
-    padding: 0;
-    border-right: 1px solid #333;
-}
-
-.navigation li:last-child {
-    border-right: 0;
-}
-
-.navigation a {
-    display: block;
-    padding: 6px 12px;
-    color: #aaa;
-    font-family: Tahoma, Verdana, Arial, sans-serif;
-    font-size: 11px;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-}
-
-.navigation a:hover {
-    color: #fff;
-    background: #181818;
-    text-decoration: none;
-}
-
-/* MAIN: TWO COLUMNS */
-
-main {
-    display: grid;
-    grid-template-columns: 300px 300px;
-    column-gap: 40px;
-    align-items: start;
-    padding: 0;
-}
-
-.main-left,
-.main-right {
-    min-width: 0;
-    text-align: left;
-}
-
-/* BANNERS */
-
-.main-left > a {
-    display: table;
-    width: fit-content;
-    max-width: 100%;
-    margin: 0 0 30px;
-    padding: 0;
-    line-height: 0;
-}
-
-.banner {
-    display: block;
-    width: 300px;
-    height: auto;
-    max-width: 100%;
-    margin: 0;
-    padding: 0;
-    border: 0;
-    object-fit: contain;
-}
-
-/* DECORATIVE IMAGE */
-
-.decoration-image {
-    display: block;
-    width: 300px;
-    height: 300px;
-    max-width: 100%;
-    object-fit: contain;
-    border: 1px solid #222;
-}
-
-/* SOCIAL */
-
-.social {
-    margin: 0 0 25px;
-    padding-left: 25px;
-    list-style: disc;
-}
-
-.social li {
-    margin: 0 0 7px;
-}
-
-.social a {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.social img {
-    width: 18px;
-    height: 18px;
-    padding: 1px;
-    border: 0;
-    background: transparent;
-    object-fit: contain;
-}
-
-/* FOOTER */
-
-footer {
-    margin-top: 40px;
-    padding: 0;
-    text-align: left;
-    color: #444;
-    font-size: 11px;
-}
-
-footer p {
-    margin: 0;
-    color: #444;
-}
-
-footer a {
-    color: #666;
-}
-
-/* MOBILE */
-
-@media (max-width: 700px) {
-
-    body {
-        padding: 20px;
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Pnaklendorf Mythos",
+        "url": "https://pnaklendorf.com/",
+        "image": "https://pnaklendorf.com/Victory.jpg",
+        "author": {
+            "@type": "Person",
+            "name": "Ricardo Meyer",
+            "alternateName": "Ricardo Meyer Manríquez"
+        },
+        "description": "The Cthulhu Mythos of Ricardo Meyer.",
+        "inLanguage": "en",
+        "genre": [
+            "Horror literature",
+            "Cthulhu Mythos",
+            "Cosmic horror"
+        ]
     }
+    </script>
 
-    main {
-        grid-template-columns: minmax(0, 1fr);
-        row-gap: 30px;
-    }
+    <style>
+        * {
+            box-sizing: border-box;
+        }
 
-    .banner {
-        max-width: 100%;
-    }
+        body {
+            background-color: #000;
+            color: #ccc;
+            font-family: Tahoma, Verdana, Arial, sans-serif;
+            font-size: 16px;
+            margin: 0;
+            padding: 30px;
+            text-align: center;
+        }
 
-    .decoration-image {
-        max-width: 100%;
-    }
+        .site-container {
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
 
-}
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
 
-</style>
+        .header-image {
+            width: 220px;
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto 15px;
+        }
 
+        h1 {
+            color: #fff;
+            margin: 10px 0;
+        }
+
+        .welcome {
+            margin: 10px 0;
+        }
+
+        nav {
+            margin-top: 25px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 13px;
+            margin: 0 12px;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 300px 300px;
+            column-gap: 40px;
+            align-items: start;
+            justify-content: center;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0;
+            text-align: left;
+        }
+
+        .main-left,
+        .main-right {
+            min-width: 0;
+            text-align: left;
+        }
+
+        .banner-link {
+            display: table;
+            width: fit-content;
+            max-width: 100%;
+            margin: 0 0 30px 0;
+            padding: 0;
+            line-height: 0;
+        }
+
+        .banner {
+            display: block;
+            width: 300px;
+            height: auto;
+            max-width: 100%;
+            margin: 0;
+            padding: 0;
+            border: 0;
+        }
+
+        h2 {
+            color: #fff;
+            font-size: 18px;
+            margin: 20px 0 12px;
+        }
+
+        .social-link {
+            display: block;
+            width: fit-content;
+            margin: 10px 0;
+            color: #aaa;
+            text-decoration: none;
+        }
+
+        .social-link:hover {
+            color: #fff;
+        }
+
+        .social-icon {
+            width: 24px;
+            height: 24px;
+            object-fit: contain;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+
+        .decoration-image {
+            display: block;
+            width: 300px;
+            height: 300px;
+            max-width: 100%;
+            object-fit: cover;
+            margin: 0;
+        }
+
+        footer {
+            margin-top: 50px;
+            color: #777;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #aaa;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 20px;
+            }
+
+            main {
+                grid-template-columns: minmax(0, 1fr);
+                row-gap: 30px;
+                justify-content: center;
+            }
+
+            .main-left,
+            .main-right {
+                width: 100%;
+            }
+
+            .banner,
+            .decoration-image {
+                max-width: 100%;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<div class="page">
+<div class="site-container">
 
-<header>
+    <header>
+        <img src="Pnaklendorf.png" alt="Pnaklendorf" class="header-image">
 
-<img src="Pnaklendorf.png"
-     alt="Pnaklendorf"
-     width="220">
+        <h1>PNAKLENDORF</h1>
 
-<h1>PNAKLENDORF</h1>
+        <p class="welcome">Welcome to Pnaklendorf Mythos</p>
 
-<p>
-    Welcome to <b>Pnaklendorf Mythos</b>,
-    the Cthulhu Mythos of Ricardo Meyer.
-</p>
+        <p>Ad Maiorem Cthulhu Gloriam</p>
 
-<p>
-    <i>Homo sum, humani nihil a me alienum puto.</i>
-</p>
+        <nav>
+            <a href="refugiobizarro.html">REFUGIO BIZARRO</a>
+            <a href="https://ligotti.net/index.php?resources/shangri-la-93-ghizguth-mythos.2/">SHANGRI-LA 93</a>
+            <a href="https://pnaklendorf.com/downloads.html">DOWNLOADS</a>
+        </nav>
+    </header>
 
-<hr>
+    <main>
 
-<ul class="navigation">
+        <div class="main-left">
 
-<li>
-    <a href="refugiobizarro.html">
-        REFUGIO BIZARRO
-    </a>
-</li>
+            <a class="banner-link" href="https://www.ligotti.net/index.php?members/r-von-pnaklendorf.5048/">
+                <img
+                    src="nightmare_banner.jpg"
+                    alt="Ricardo Meyer user profile on Thomas Ligotti Online"
+                    class="banner">
+            </a>
 
-<li>
-    <a href="https://ligotti.net/index.php?resources/shangri-la-93-ghizguth-mythos.2/">
-        SHANGRI-LA 93
-    </a>
-</li>
+            <a class="banner-link" href="https://innerdemonsrecords.bandcamp.com/">
+                <img
+                    src="InnerDemonsRecords.jpg"
+                    alt="Inner Demons Records"
+                    class="banner">
+            </a>
 
-<li>
-    <a href="https://pnaklendorf.com/downloads.html">
-        DOWNLOADS
-    </a>
-</li>
+            <h2>Social</h2>
 
-</ul>
+            <a class="social-link" href="https://bandcamp.com/pnaklendorf">
+                <img src="bandcamp.png" alt="" class="social-icon">
+                Bandcamp
+            </a>
 
-<hr>
+            <a class="social-link" href="https://www.reddit.com/user/VonPnaklendorf/">
+                <img src="Reddit.png" alt="" class="social-icon">
+                Reddit
+            </a>
 
-</header>
+        </div>
 
-<main>
+        <div class="main-right">
+            <img
+                src="thelemitesgohome.png"
+                alt="THELEMITES GO HOME"
+                class="decoration-image">
+        </div>
 
-    <!-- LEFT COLUMN -->
+    </main>
 
-    <div class="main-left">
-
-        <a href="https://www.ligotti.net/index.php?members/r-von-pnaklendorf.5048/">
-
-            <img class="banner"
-                 src="nightmare_banner.jpg"
-                 width="300"
-                 alt="Ricardo Meyer user profile on Thomas Ligotti Online">
-
-        </a>
-
-        <a href="https://innerdemonsrecords.bandcamp.com/">
-
-            <img class="banner"
-                 src="InnerDemonsRecords.jpg"
-                 width="300"
-                 alt="Inner Demons Records">
-
-        </a>
-
-        <h2 class="social-title">
-            Social
-        </h2>
-
-        <ul class="social">
-
-            <li>
-                <a href="https://bandcamp.com/pnaklendorf">
-
-                    <img src="bandcamp.png"
-                         alt="Bandcamp">
-
-                    <span>
-                        Bandcamp
-                    </span>
-
-                </a>
-            </li>
-
-            <li>
-                <a href="https://www.reddit.com/user/VonPnaklendorf/">
-
-                    <img src="Reddit.png"
-                         alt="Reddit">
-
-                    <span>
-                        Reddit
-                    </span>
-
-                </a>
-            </li>
-
-        </ul>
-
-    </div>
-
-    <!-- RIGHT COLUMN -->
-
-    <div class="main-right">
-
-        <img class="decoration-image"
-             src="thelemitesgohome.png"
-             alt="THELEMITES GO HOME">
-
-    </div>
-
-</main>
-
-<footer>
-
-<hr>
-
-<p>
-    © All Rights Reserved. | Contact:
-    <a href="mailto:meyer@pnaklendorf.com">meyer@pnaklendorf.com</a>
-</p>
-
-</footer>
+    <footer>
+        © All Rights Reserved. | Contact:
+        <a href="mailto:meyer@pnaklendorf.com">meyer@pnaklendorf.com</a>
+    </footer>
 
 </div>
 
 </body>
-
 </html>
-
-
