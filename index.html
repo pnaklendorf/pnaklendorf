@@ -201,16 +201,42 @@ hr {
     text-decoration: none;
 }
 
-/* MAIN: DEFAULT HTML FLOW */
+/* MAIN: TWO COLUMNS */
 
 main {
-    display: block;
+    display: grid;
+    grid-template-columns: 300px 300px;
+    column-gap: 40px;
+    align-items: start;
     padding: 0;
 }
 
 .main-left,
 .main-right {
+    min-width: 0;
+    text-align: left;
+}
+
+/* BANNERS */
+
+.main-left > a {
+    display: table;
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 0 30px;
+    padding: 0;
+    line-height: 0;
+}
+
+.banner {
     display: block;
+    width: 300px;
+    height: auto;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    object-fit: contain;
 }
 
 /* DECORATIVE IMAGE */
@@ -220,7 +246,7 @@ main {
     width: 300px;
     height: 300px;
     max-width: 100%;
-    object-fit: cover;
+    object-fit: contain;
     border: 1px solid #222;
 }
 
@@ -251,17 +277,6 @@ main {
     object-fit: contain;
 }
 
-/* BANNERS */
-
-.banner {
-    display: block;
-    width: 300px;
-    height: auto;
-    max-width: 100%;
-    margin: 0 0 30px;
-    object-fit: contain;
-}
-
 /* FOOTER */
 
 footer {
@@ -283,10 +298,23 @@ footer a {
 
 /* MOBILE */
 
-@media (max-width: 600px) {
+@media (max-width: 700px) {
 
     body {
         padding: 20px;
+    }
+
+    main {
+        grid-template-columns: minmax(0, 1fr);
+        row-gap: 30px;
+    }
+
+    .banner {
+        max-width: 100%;
+    }
+
+    .decoration-image {
+        max-width: 100%;
     }
 
 }
@@ -346,7 +374,7 @@ footer a {
 
 <main>
 
-    <!-- LEFT COLUMN: EXISTING CONTENT -->
+    <!-- LEFT COLUMN -->
 
     <div class="main-left">
 
@@ -404,6 +432,8 @@ footer a {
 
     </div>
 
+    <!-- RIGHT COLUMN -->
+
     <div class="main-right">
 
         <img class="decoration-image"
@@ -430,4 +460,5 @@ footer a {
 </body>
 
 </html>
+
 
