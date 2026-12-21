@@ -124,7 +124,7 @@
             border-left: 1px solid #49302a;
         }
 
-        /* Vertical ornamental lines */
+        /* VERTICAL ORNAMENTAL LINES - NO SYMBOL */
 
         .side-decoration::before {
             content: "";
@@ -150,45 +150,10 @@
             border-right: 1px solid rgba(137, 88, 71, 0.25);
         }
 
-        /* Repeated gothic ornaments */
+        /* CRUCIFORM DECORATION REMOVED */
 
         .side-decoration::after {
-            content: "✥";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            color: rgba(167, 119, 96, 0.24);
-            font-size: 23px;
-            letter-spacing: 0;
-
-            background:
-                radial-gradient(
-                    circle at center 12%,
-                    rgba(133, 79, 62, 0.2) 0px,
-                    transparent 24px
-                ),
-                radial-gradient(
-                    circle at center 38%,
-                    rgba(133, 79, 62, 0.16) 0px,
-                    transparent 24px
-                ),
-                radial-gradient(
-                    circle at center 64%,
-                    rgba(133, 79, 62, 0.16) 0px,
-                    transparent 24px
-                ),
-                radial-gradient(
-                    circle at center 90%,
-                    rgba(133, 79, 62, 0.2) 0px,
-                    transparent 24px
-                );
+            content: none;
         }
 
         /* =====================================
