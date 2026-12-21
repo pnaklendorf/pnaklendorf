@@ -56,9 +56,9 @@
 
         body {
             background-color: #000;
-            color: #ccc;
-            font-family: Tahoma, Verdana, Arial, sans-serif;
-            font-size: 16px;
+            color: #c9c0b8;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 15px;
             margin: 0;
             padding: 30px;
             text-align: center;
@@ -72,7 +72,7 @@
 
         header {
             text-align: center;
-            margin-bottom: 30px;
+            margin-bottom: 35px;
         }
 
         .header-image {
@@ -84,29 +84,90 @@
         }
 
         h1 {
-            color: #fff;
+            color: #e0d4ca;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 30px;
+            font-weight: normal;
+            letter-spacing: 3px;
             margin: 10px 0;
         }
 
         .welcome {
             margin: 10px 0;
+            color: #b8aaa0;
+            font-size: 15px;
         }
 
+        /* NAVIGATION BAR - EARLY 2000s */
+
         nav {
-            margin-top: 25px;
-            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            width: 100%;
+            margin: 28px auto 0;
+            padding: 0;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(90, 48, 43, 0.35),
+                    rgba(20, 10, 9, 0.95) 45%,
+                    rgba(48, 22, 20, 0.9)
+                );
+
+            border-top: 1px solid #76534a;
+            border-bottom: 1px solid #76534a;
+
+            box-shadow:
+                inset 0 1px 0 rgba(210, 170, 145, 0.12),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.9),
+                0 3px 8px rgba(0, 0, 0, 0.8);
         }
 
         nav a {
-            color: #aaa;
+            display: inline-block;
+            color: #c5b3a8;
             text-decoration: none;
-            font-size: 13px;
-            margin: 0 12px;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 14px;
+            font-variant: small-caps;
+            letter-spacing: 1px;
+
+            padding: 13px 24px;
+            margin: 0;
+
+            border-left: 1px solid rgba(120, 83, 72, 0.35);
+
+            text-shadow: 1px 1px 2px #000;
+
+            transition:
+                color 0.2s ease,
+                background 0.2s ease,
+                box-shadow 0.2s ease;
+        }
+
+        nav a:last-child {
+            border-right: 1px solid rgba(120, 83, 72, 0.35);
         }
 
         nav a:hover {
-            color: #fff;
+            color: #f0dfd0;
+
+            background:
+                linear-gradient(
+                    to bottom,
+                    rgba(115, 57, 48, 0.45),
+                    rgba(55, 24, 21, 0.8)
+                );
+
+            box-shadow:
+                inset 0 1px 0 rgba(210, 160, 130, 0.18),
+                inset 0 -2px 0 #81574b;
         }
+
+        /* MAIN CONTENT */
 
         main {
             display: grid;
@@ -125,6 +186,8 @@
             min-width: 0;
             text-align: left;
         }
+
+        /* BANNERS */
 
         .banner-link {
             display: table;
@@ -145,22 +208,32 @@
             border: 0;
         }
 
+        /* SOCIAL */
+
         h2 {
-            color: #fff;
-            font-size: 18px;
-            margin: 20px 0 12px;
+            color: #c9b4a7;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 19px;
+            font-weight: normal;
+            font-variant: small-caps;
+            letter-spacing: 1px;
+            margin: 20px 0 15px;
+            border-bottom: 1px solid #38201c;
+            padding-bottom: 7px;
         }
 
         .social-link {
             display: block;
             width: fit-content;
-            margin: 10px 0;
-            color: #aaa;
+            margin: 12px 0;
+            color: #bca99e;
             text-decoration: none;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 15px;
         }
 
         .social-link:hover {
-            color: #fff;
+            color: #eee0d4;
         }
 
         .social-icon {
@@ -171,6 +244,8 @@
             margin-right: 8px;
         }
 
+        /* RIGHT COLUMN */
+
         .decoration-image {
             display: block;
             width: 300px;
@@ -180,25 +255,48 @@
             margin: 0;
         }
 
+        /* FOOTER */
+
         footer {
             margin-top: 50px;
-            color: #777;
-            font-size: 12px;
+            color: #77665e;
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 13px;
             text-align: center;
         }
 
         footer a {
-            color: #aaa;
+            color: #b49a8d;
             text-decoration: none;
         }
 
         footer a:hover {
-            color: #fff;
+            color: #e8d5c8;
         }
+
+        /* MOBILE */
 
         @media (max-width: 700px) {
             body {
                 padding: 20px;
+            }
+
+            nav {
+                flex-direction: column;
+            }
+
+            nav a {
+                display: block;
+                width: 100%;
+                border-left: 0;
+                border-right: 0;
+                border-bottom: 1px solid rgba(120, 83, 72, 0.25);
+                padding: 12px;
+            }
+
+            nav a:last-child {
+                border-right: 0;
+                border-bottom: 0;
             }
 
             main {
