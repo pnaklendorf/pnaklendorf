@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -71,20 +72,23 @@ content="Pnaklendorf Mythos">
 
 <style>
 
+/* GENERAL */
+
 body {
     margin: 0;
     padding: 30px;
     background: #000;
     color: #ccc;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 16px;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
+    font-size: 13px;
     line-height: 1.6;
 }
 
 .page {
     max-width: 1100px;
-    margin: 0 auto;
 }
+
+/* HEADER */
 
 header {
     padding: 0;
@@ -102,6 +106,7 @@ header > img {
 h1 {
     margin: 0 0 5px;
     color: #fff;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
     font-size: 18px;
     font-weight: normal;
     letter-spacing: 0.08em;
@@ -110,7 +115,8 @@ h1 {
 h2 {
     margin: 35px 0 5px;
     color: #fff;
-    font-size: 18px;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
+    font-size: 16px;
     font-weight: normal;
     letter-spacing: 0.05em;
 }
@@ -129,6 +135,8 @@ header p:last-of-type {
     color: #555;
 }
 
+/* LINKS */
+
 a {
     color: #aaa;
     text-decoration: none;
@@ -144,12 +152,16 @@ a:hover {
     text-decoration: underline;
 }
 
+/* SEPARATORS */
+
 hr {
     width: 100%;
     margin: 25px 0;
     border: 0;
     border-top: 1px solid #222;
 }
+
+/* NAVIGATION */
 
 .navigation {
     display: flex;
@@ -177,8 +189,8 @@ hr {
     display: block;
     padding: 6px 12px;
     color: #aaa;
-    font-family: Georgia, "Times New Roman", serif;
-    font-size: 13px;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
+    font-size: 11px;
     letter-spacing: 0.04em;
     text-decoration: none;
 }
@@ -189,22 +201,16 @@ hr {
     text-decoration: none;
 }
 
-/* MAIN: TWO COLUMNS */
+/* MAIN: DEFAULT HTML FLOW */
 
 main {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
+    display: block;
     padding: 0;
-    text-align: left;
 }
 
-.main-left {
-    min-width: 0;
-}
-
+.main-left,
 .main-right {
-    min-width: 0;
+    display: block;
 }
 
 /* DECORATIVE IMAGE */
@@ -217,6 +223,8 @@ main {
     object-fit: cover;
     border: 1px solid #222;
 }
+
+/* SOCIAL */
 
 .social {
     margin: 0 0 25px;
@@ -243,19 +251,25 @@ main {
     object-fit: contain;
 }
 
+/* BANNERS */
+
 .banner {
     display: block;
     width: 300px;
+    height: auto;
     max-width: 100%;
     margin: 0 0 30px;
+    object-fit: contain;
 }
+
+/* FOOTER */
 
 footer {
     margin-top: 40px;
     padding: 0;
     text-align: left;
     color: #444;
-    font-size: 12px;
+    font-size: 11px;
 }
 
 footer p {
@@ -273,11 +287,6 @@ footer a {
 
     body {
         padding: 20px;
-    }
-
-    main {
-        grid-template-columns: 1fr;
-        gap: 30px;
     }
 
 }
@@ -358,7 +367,6 @@ footer a {
                  alt="Inner Demons Records">
 
         </a>
-      
 
         <h2 class="social-title">
             Social
@@ -396,8 +404,6 @@ footer a {
 
     </div>
 
-   
-
     <div class="main-right">
 
         <img class="decoration-image"
@@ -424,3 +430,4 @@ footer a {
 </body>
 
 </html>
+
