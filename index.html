@@ -54,9 +54,9 @@
         }
 
         body {
-            background-color: #050a10;
-            color: #899eae;
-            font-family: Georgia, "Times New Roman", serif;
+            background-color: #080808;
+            color: #b0b0b0;
+            font-family: Arial, Helvetica, sans-serif;
             font-size: 15px;
             margin: 0;
             padding: 30px;
@@ -65,8 +65,7 @@
         }
 
         /* =====================================
-           DARK BLUE SIDE DECORATIONS
-           NIGHTMARE BANNER INSPIRED
+           BLACK SIDE BORDERS
         ===================================== */
 
         .side-decoration {
@@ -77,78 +76,20 @@
             z-index: 0;
             pointer-events: none;
             overflow: hidden;
-
-            background-color: #07111b;
-
-            background-image:
-                radial-gradient(
-                    ellipse at center,
-                    rgba(27, 67, 96, 0.24) 0%,
-                    rgba(12, 34, 52, 0.18) 38%,
-                    transparent 75%
-                ),
-                repeating-linear-gradient(
-                    45deg,
-                    transparent 0px,
-                    transparent 12px,
-                    rgba(55, 91, 116, 0.06) 13px,
-                    transparent 15px,
-                    transparent 26px
-                ),
-                repeating-linear-gradient(
-                    -45deg,
-                    transparent 0px,
-                    transparent 12px,
-                    rgba(55, 91, 116, 0.05) 13px,
-                    transparent 15px,
-                    transparent 26px
-                ),
-                linear-gradient(
-                    to right,
-                    #03080d,
-                    #102436 45%,
-                    #07121d
-                );
-
-            box-shadow:
-                inset 0 0 35px #000,
-                inset 0 0 12px rgba(31, 73, 101, 0.16);
+            background: #000000;
         }
 
         .side-left {
             left: 0;
-            border-right: 1px solid #1b3448;
+            border-right: 1px solid #202020;
         }
 
         .side-right {
             right: 0;
-            border-left: 1px solid #1b3448;
+            border-left: 1px solid #202020;
         }
 
-        .side-decoration::before {
-            content: "";
-            position: absolute;
-            top: 18px;
-            bottom: 18px;
-            left: 50%;
-            width: 30px;
-            transform: translateX(-50%);
-
-            background:
-                repeating-linear-gradient(
-                    135deg,
-                    transparent 0px,
-                    transparent 9px,
-                    rgba(76, 112, 137, 0.12) 10px,
-                    rgba(76, 112, 137, 0.12) 11px,
-                    transparent 12px,
-                    transparent 20px
-                );
-
-            border-left: 1px solid rgba(58, 91, 114, 0.16);
-            border-right: 1px solid rgba(58, 91, 114, 0.16);
-        }
-
+        .side-decoration::before,
         .side-decoration::after {
             content: none;
         }
@@ -179,8 +120,8 @@
         }
 
         h1 {
-            color: #a9bac7;
-            font-family: Georgia, "Times New Roman", serif;
+            color: #d0d0d0;
+            font-family: Arial, Helvetica, sans-serif;
             font-size: 30px;
             font-weight: normal;
             letter-spacing: 3px;
@@ -190,12 +131,12 @@
 
         .welcome {
             margin: 10px 0;
-            color: #8297a8;
+            color: #a5a5a5;
             font-size: 15px;
         }
 
         /* =====================================
-           NAVIGATION BAR - EARLY 2000s
+           NAVIGATION BAR
         ===================================== */
 
         nav {
@@ -210,33 +151,31 @@
             background:
                 linear-gradient(
                     to bottom,
-                    rgba(27, 57, 79, 0.38),
-                    rgba(5, 13, 21, 0.97) 45%,
-                    rgba(13, 34, 50, 0.92)
+                    rgba(115, 115, 115, 0.18),
+                    rgba(8, 8, 8, 0.98) 45%,
+                    rgba(38, 38, 38, 0.92)
                 );
 
-            border-top: 1px solid #29465c;
-            border-bottom: 1px solid #29465c;
+            border-top: 1px solid #505050;
+            border-bottom: 1px solid #505050;
 
             box-shadow:
-                inset 0 1px 0 rgba(110, 145, 168, 0.06),
+                inset 0 1px 0 rgba(220, 220, 220, 0.04),
                 inset 0 -1px 0 rgba(0, 0, 0, 0.9),
                 0 3px 8px rgba(0, 0, 0, 0.8);
         }
 
         nav a {
             display: inline-block;
-            color: #91a8b9;
+            color: #b8b8b8;
             text-decoration: none;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 14px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 13px;
             font-variant: small-caps;
             letter-spacing: 1px;
             padding: 13px 24px;
             margin: 0;
-
-            border-left: 1px solid rgba(65, 99, 123, 0.22);
-
+            border-left: 1px solid rgba(180, 180, 180, 0.18);
             text-shadow: 1px 1px 2px #000;
 
             transition:
@@ -246,22 +185,22 @@
         }
 
         nav a:last-child {
-            border-right: 1px solid rgba(65, 99, 123, 0.22);
+            border-right: 1px solid rgba(180, 180, 180, 0.18);
         }
 
         nav a:hover {
-            color: #c0d0dc;
+            color: #eeeeee;
 
             background:
                 linear-gradient(
                     to bottom,
-                    rgba(42, 82, 111, 0.35),
-                    rgba(12, 32, 48, 0.85)
+                    rgba(150, 150, 150, 0.22),
+                    rgba(35, 35, 35, 0.92)
                 );
 
             box-shadow:
-                inset 0 1px 0 rgba(130, 165, 187, 0.08),
-                inset 0 -2px 0 #34546b;
+                inset 0 1px 0 rgba(220, 220, 220, 0.08),
+                inset 0 -2px 0 #777777;
         }
 
         /* =====================================
@@ -310,14 +249,14 @@
         /* SOCIAL */
 
         h2 {
-            color: #9aafbd;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 19px;
+            color: #c0c0c0;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 18px;
             font-weight: normal;
             font-variant: small-caps;
             letter-spacing: 1px;
             margin: 20px 0 15px;
-            border-bottom: 1px solid #1b3448;
+            border-bottom: 1px solid #454545;
             padding-bottom: 7px;
         }
 
@@ -325,14 +264,14 @@
             display: block;
             width: fit-content;
             margin: 12px 0;
-            color: #899eae;
+            color: #b0b0b0;
             text-decoration: none;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
         }
 
         .social-link:hover {
-            color: #bacbd6;
+            color: #e0e0e0;
             text-shadow: none;
         }
 
@@ -359,19 +298,19 @@
 
         footer {
             margin-top: 50px;
-            color: #536b7d;
-            font-family: Georgia, "Times New Roman", serif;
-            font-size: 13px;
+            color: #858585;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
             text-align: center;
         }
 
         footer a {
-            color: #829bad;
+            color: #b0b0b0;
             text-decoration: none;
         }
 
         footer a:hover {
-            color: #b0c2cf;
+            color: #e0e0e0;
         }
 
         /* =====================================
@@ -396,7 +335,7 @@
                 width: 100%;
                 border-left: 0;
                 border-right: 0;
-                border-bottom: 1px solid rgba(65, 99, 123, 0.18);
+                border-bottom: 1px solid rgba(180, 180, 180, 0.18);
                 padding: 12px;
             }
 
@@ -420,147 +359,6 @@
             .decoration-image {
                 max-width: 100%;
             }
-        }
-
-        /* =====================================
-           MONOCHROME THEME OVERRIDES
-           Original descriptions and metadata preserved
-        ===================================== */
-
-        body {
-            background-color: #080808;
-            color: #b0b0b0;
-        }
-
-        .side-decoration {
-            background-color: #101010;
-            background-image:
-                radial-gradient(
-                    ellipse at center,
-                    rgba(150, 150, 150, 0.12) 0%,
-                    rgba(70, 70, 70, 0.10) 38%,
-                    transparent 75%
-                ),
-                repeating-linear-gradient(
-                    45deg,
-                    transparent 0px,
-                    transparent 12px,
-                    rgba(190, 190, 190, 0.045) 13px,
-                    transparent 15px,
-                    transparent 26px
-                ),
-                repeating-linear-gradient(
-                    -45deg,
-                    transparent 0px,
-                    transparent 12px,
-                    rgba(190, 190, 190, 0.04) 13px,
-                    transparent 15px,
-                    transparent 26px
-                ),
-                linear-gradient(
-                    to right,
-                    #050505,
-                    #242424 45%,
-                    #101010
-                );
-
-            box-shadow:
-                inset 0 0 35px #000,
-                inset 0 0 12px rgba(180, 180, 180, 0.08);
-        }
-
-        .side-left {
-            border-right-color: #393939;
-        }
-
-        .side-right {
-            border-left-color: #393939;
-        }
-
-        .side-decoration::before {
-            background:
-                repeating-linear-gradient(
-                    135deg,
-                    transparent 0px,
-                    transparent 9px,
-                    rgba(190, 190, 190, 0.10) 10px,
-                    rgba(190, 190, 190, 0.10) 11px,
-                    transparent 12px,
-                    transparent 20px
-                );
-
-            border-left-color: rgba(170, 170, 170, 0.14);
-            border-right-color: rgba(170, 170, 170, 0.14);
-        }
-
-        h1 {
-            color: #d0d0d0;
-        }
-
-        .welcome {
-            color: #a5a5a5;
-        }
-
-        nav {
-            background:
-                linear-gradient(
-                    to bottom,
-                    rgba(115, 115, 115, 0.18),
-                    rgba(8, 8, 8, 0.98) 45%,
-                    rgba(38, 38, 38, 0.92)
-                );
-
-            border-top-color: #505050;
-            border-bottom-color: #505050;
-        }
-
-        nav a {
-            color: #b8b8b8;
-            border-left-color: rgba(180, 180, 180, 0.18);
-        }
-
-        nav a:last-child {
-            border-right-color: rgba(180, 180, 180, 0.18);
-        }
-
-        nav a:hover {
-            color: #eeeeee;
-
-            background:
-                linear-gradient(
-                    to bottom,
-                    rgba(150, 150, 150, 0.22),
-                    rgba(35, 35, 35, 0.92)
-                );
-
-            box-shadow:
-                inset 0 1px 0 rgba(220, 220, 220, 0.08),
-                inset 0 -2px 0 #777777;
-        }
-
-        h2 {
-            color: #c0c0c0;
-            border-bottom-color: #454545;
-        }
-
-        .social-link {
-            color: #b0b0b0;
-        }
-
-        .social-link:hover {
-            color: #e0e0e0;
-        }
-
-        footer {
-            color: #858585;
-        }
-
-        footer a {
-            color: #b0b0b0;
-        }
-
-        footer a:hover {
-            color: #e0e0e0;
         }
 
     </style>
@@ -639,3 +437,4 @@
 
 </body>
 </html>
+
